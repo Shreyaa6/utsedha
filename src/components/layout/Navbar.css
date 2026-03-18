@@ -8,11 +8,17 @@
   justify-content: center;
   align-items: center;
   z-index: 1000;
-  background: transparent;
+  background: rgba(18, 44, 79, 0.1); /* Very faint midnight */
   backdrop-filter: blur(15px);
   -webkit-backdrop-filter: blur(15px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(251, 249, 228, 0.05); /* Pearl outline */
   transition: all 0.3s ease;
+}
+
+.navbar.scrolled {
+  background: rgba(8, 15, 24, 0.95); /* Deep dark opaque background */
+  border-bottom: 1px solid var(--accent-color);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
 }
 
 .navbar-container {
